@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DocDrop</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>DocDrop</h1>
+      <p>Upload a receipt, an image or a PDF. We store it and pull out the details.</p>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>Upload</h2>
+        <form id="upload-form">
+          <input id="file" type="file" accept=".png,.jpg,.jpeg,.pdf,image/png,image/jpeg,application/pdf" required />
+          <button id="upload-button" type="submit">Upload</button>
+        </form>
+        <p id="upload-status" class="muted" role="status"></p>
+      </section>
+
+      <section class="card">
+        <div class="row">
+          <h2>Your documents</h2>
+          <span id="api-status" class="muted"></span>
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>File</th>
+              <th>Status</th>
+              <th>Type</th>
+              <th>Size</th>
+              <th>Details</th>
+              <th>Uploaded</th>
+            </tr>
+          </thead>
+          <tbody id="documents"></tbody>
+        </table>
+        <p id="empty" class="muted">Nothing uploaded yet.</p>
+      </section>
+
+      <section id="detail" class="card" hidden>
+        <div class="row">
+          <h2 id="detail-title"></h2>
+          <button id="detail-close" type="button" class="secondary">Close</button>
+        </div>
+        <div class="detail-body">
+          <img id="detail-thumb" alt="Thumbnail" hidden />
+          <dl id="detail-fields"></dl>
+        </div>
+        <a id="detail-download" target="_blank" rel="noopener" hidden>Open original</a>
+      </section>
+    </main>
+
+    <script src="config.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

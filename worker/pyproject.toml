@@ -1,0 +1,16 @@
+[project]
+name = "docdrop-worker"
+version = "0.1.0"
+description = "DocDrop worker: reads jobs from SQS, analyses uploaded files from S3, writes results to Postgres"
+requires-python = ">=3.12"
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "W"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

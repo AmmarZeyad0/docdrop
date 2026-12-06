@@ -1,0 +1,5 @@
+boto3==1.44.19
+psycopg[binary]==3.3.9
+pillow==13.0.0
+pypdf==7.2.0
+prometheus-client==0.26.0
