@@ -2,7 +2,8 @@
 
 Upload a receipt, an image or a PDF. DocDrop stores it in S3, a background worker works out what it is
 (real file type, size, SHA-256, page count, image dimensions, a thumbnail) and the page shows the result.
-
+this is just a test.
+  
 > **This is the application code as the dev team hands it over.** There are no Dockerfiles, no compose
 > file, no CI pipeline, no Kubernetes manifests and no Terraform. Getting it to production is the
 > platform work. The section [Notes for the platform team](#notes-for-the-platform-team) lists what the
